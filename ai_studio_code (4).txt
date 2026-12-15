@@ -1,0 +1,12 @@
+{
+  "projectId": "gen-lang-client-0552944430",
+  "appId": "1:741944511747:web:0209fd02e7fba3739bed36",
+  "apiKey": "AIzaSyAmmAKmsHXn41DBFzV8do3rYHA6n2bziNw",
+  "authDomain": "gen-lang-client-0552944430.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-f608a9d7-a1f5-4613-8c76-d0eb9c8aff86",
+  "storageBucket": "gen-lang-client-0552944430.firebasestorage.app",
+  "messagingSenderId": "741944511747",
+  "measurementId": "",
+  "oAuthClientId": "741944511747-4ndgtp178qlg0383q7ae7r2hspihpn2q.apps.googleusercontent.com",
+  "recaptchaSiteKey": ""
+}
